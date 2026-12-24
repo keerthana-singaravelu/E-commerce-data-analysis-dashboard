@@ -3,7 +3,7 @@
 
 Welcome to my portfolio! I am an undergraduate student specializing in Commerce and actively transitioning into data analytics and technical domains. I specialize in turning complex datasets into clear, interactive, business-driven stories.
 <p align="center">
-  <img src="https://github.com/keerthana-singaravelu/E-commerce-data-analysis-dashboard/blob/main/Screenshot%20(100).png" alt="Dashboard screenshot" width="800" />
+  <img src="https://github.com/keerthana-singaravelu/E-commerce-data-analysis-dashboard/blob/main/e%20_%20commerce_1.jpeg" alt="Dashboard screenshot" width="800" />
 </p>
 ---
 
